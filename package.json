@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 100.64.0.2 --port 4173",
+    "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview --host 100.64.0.2 --port 4173",
+    "preview": "vite preview",
     "test": "playwright test"
   },
   "dependencies": {

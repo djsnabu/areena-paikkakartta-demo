@@ -6,7 +6,8 @@ export default defineConfig({
     baseURL: 'http://127.0.0.1:4174',
     browserName: 'chromium',
     launchOptions: {
-      executablePath: '/usr/bin/chromium',
+      // Ilman CHROMIUM_PATH-muuttujaa käytetään Playwrightin omaa selainta.
+      executablePath: process.env.CHROMIUM_PATH || undefined,
       args: ['--no-sandbox'],
     },
   },
